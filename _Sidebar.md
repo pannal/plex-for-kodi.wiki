@@ -1,6 +1,5 @@
 * [Home](https://github.com/pannal/plex-for-kodi/wiki/Home)
 * [Getting Started](https://github.com/pannal/plex-for-kodi/wiki/Getting-Started)
-* [advancedsettings.xml](https://kodi.wiki/view/Advancedsettings.xml)
 * [Platforms](https://github.com/pannal/plex-for-kodi/wiki/Platforms)
   * [Android](https://github.com/pannal/plex-for-kodi/wiki/Platforms%3A-Android)
 * [Devices](https://github.com/pannal/plex-for-kodi/wiki/Devices)
@@ -8,3 +7,4 @@
     * [Basic Setup](https://github.com/pannal/plex-for-kodi/wiki/Devices---NVIDIA-SHIELD-Pro-(2019)-Basic-Setup)
     * [Access Data](https://github.com/pannal/plex-for-kodi/wiki/Devices---NVIDIA-SHIELD-Pro-(2019)-Access-Data)
 * [Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
+  * [advancedsettings.xml](https://kodi.wiki/view/Advancedsettings.xml)
