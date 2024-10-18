@@ -7,4 +7,5 @@
     * [Basic Setup](https://github.com/pannal/plex-for-kodi/wiki/Devices---NVIDIA-SHIELD-Pro-(2019)-Basic-Setup)
     * [Access Data](https://github.com/pannal/plex-for-kodi/wiki/Devices---NVIDIA-SHIELD-Pro-(2019)-Access-Data)
 * [Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
+  * [userdata folder](https://kodi.wiki/view/Userdata#Location)
   * [advancedsettings.xml](https://kodi.wiki/view/Advancedsettings.xml)
