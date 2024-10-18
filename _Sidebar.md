@@ -3,4 +3,4 @@
 * [Platforms](https://github.com/pannal/plex-for-kodi/wiki/Platforms)
   * [Android](https://github.com/pannal/plex-for-kodi/wiki/Platforms%3A-Android)
 * [Devices](https://github.com/pannal/plex-for-kodi/wiki/Devices)
-  * [NVIDIA SHIELD Pro (2019)](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%28)
+  * [NVIDIA SHIELD Pro (2019)](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%29)
