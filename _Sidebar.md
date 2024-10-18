@@ -4,5 +4,5 @@
   * [Android](https://github.com/pannal/plex-for-kodi/wiki/Platforms%3A-Android)
 * [Devices](https://github.com/pannal/plex-for-kodi/wiki/Devices)
   * [NVIDIA SHIELD Pro (2019)](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%29)
-    * [FS Access](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%29-FS-Access)
+    * [Access Data](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%29-Access-Data)
 * [Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
