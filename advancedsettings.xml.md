@@ -1,0 +1,1 @@
+How to find your [advancedsettings.xml and its settings](https://kodi.wiki/view/Advancedsettings.xml).
