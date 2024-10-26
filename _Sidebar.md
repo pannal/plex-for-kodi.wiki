@@ -7,6 +7,6 @@
   * [[WIP] NVIDIA SHIELD Pro (2019)](https://github.com/pannal/plex-for-kodi/wiki/Devices%3A-NVIDIA-SHIELD-Pro-%282019%29)
     * [[WIP] Basic Setup](https://github.com/pannal/plex-for-kodi/wiki/Devices---NVIDIA-SHIELD-Pro-(2019)-Basic-Setup)
     * [Access Data](https://github.com/pannal/plex-for-kodi/wiki/NVIDIA-SHIELD-Pro-(2019)-%E2%80%90-Access-Data)
-* [Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
+* [[WIP] Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
   * [userdata folder](https://kodi.wiki/view/Userdata#Location)
   * [advancedsettings.xml](https://kodi.wiki/view/Advancedsettings.xml)
