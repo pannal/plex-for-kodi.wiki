@@ -1,5 +1,3 @@
-# Updates
-
 Updates are handled depending on how you installed this addon. If you've installed it from the official Kodi repository, you will only receive stable updates and those updates might already be weeks or months old, once you receive them.
 
 When installed via the [Don't Panic repository](https://github.com/pannal/plex-for-kodi?tab=readme-ov-file#via-repository-recommended), you'll still only get stable updates, but you'll get them the minute your Kodi updates its repositories, so pretty instantly.
