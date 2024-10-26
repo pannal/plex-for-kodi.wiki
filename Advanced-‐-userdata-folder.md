@@ -1,0 +1,1 @@
+How to find your [userdata folder](https://kodi.wiki/view/Userdata#Location)
