@@ -1,7 +1,7 @@
 * [Home](https://github.com/pannal/plex-for-kodi/wiki/Home)
 * [[WIP] Getting Started](https://github.com/pannal/plex-for-kodi/wiki/Getting-Started)
 * [Updates](https://github.com/pannal/plex-for-kodi/wiki/Updates)
-* [Plextuary](https://github.com/pannal/plex-for-kodi/wiki/Plextuary)
+* [Plextuary/skin.plextuary](https://github.com/pannal/plex-for-kodi/wiki/Plextuary)
 * [[WIP] Platforms](https://github.com/pannal/plex-for-kodi/wiki/Platforms)
   * [[WIP] Android](https://github.com/pannal/plex-for-kodi/wiki/Platforms%3A-Android)
 * [[WIP] Devices](https://github.com/pannal/plex-for-kodi/wiki/Devices)
