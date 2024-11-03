@@ -1,6 +1,4 @@
-# AddonSettings
-
-#### Besides the numerous settings PM4K provides, there are many more fine-grained settings available outside of the addon via AddonSettings.
+### Besides the numerous settings PM4K provides, there are many more fine-grained settings available outside of the addon via AddonSettings.
 * Exit PM4K
 * Highlight the addon
 ![image](https://github.com/user-attachments/assets/70c12c88-6648-4073-9735-97ef690b75ea)
