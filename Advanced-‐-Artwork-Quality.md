@@ -2,6 +2,9 @@ Kodi uses 1080p as its maximum for artwork, which isn't suitable for 4K displays
 
 1. Go to [AddonSettings](https://github.com/pannal/plex-for-kodi/wiki/Advanced-%E2%80%90-AddonSettings)
 2. Adjust "Poster resolution scaling %" and "Background image resolution scaling %" (for NVIDIA SHIELD 2019 Pro 300% is a working value for `Poster resolution scaling %`)
+![image](https://github.com/user-attachments/assets/bfc39a1a-5b7e-4275-8aca-db97252a1ef2)
+
+
 3. Add the following to [`advancedsettings.xml`](https://github.com/pannal/plex-for-kodi/wiki/advancedsettings.xml) (for 4K):
 ```
   <fanartres>2160</fanartres>
