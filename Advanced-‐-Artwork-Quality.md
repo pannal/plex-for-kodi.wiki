@@ -8,3 +8,5 @@ Kodi uses 1080p as its maximum for artwork, which isn't suitable for 4K displays
   <imageres>2160</imageres>
 ```
 4. Restart Kodi
+
+### Attention: This will increase memory usage and might lead to crashes depending on your device.
