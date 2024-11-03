@@ -10,5 +10,6 @@
     * [Access Data](https://github.com/pannal/plex-for-kodi/wiki/NVIDIA-SHIELD-Pro-(2019)-%E2%80%90-Access-Data)
 * [[WIP] Advanced](https://github.com/pannal/plex-for-kodi/wiki/Advanced)
   * [Userdata folder](https://github.com/pannal/plex-for-kodi/wiki/Advanced-‐-userdata-folder)
+  * [AddonSettings](https://github.com/pannal/plex-for-kodi/wiki/Advanced-%E2%80%90-AddonSettings)
   * [Artwork Quality](https://github.com/pannal/plex-for-kodi/wiki/Advanced-%E2%80%90-Artwork-Quality)
   * [advancedsettings.xml](https://github.com/pannal/plex-for-kodi/wiki/advancedsettings.xml)
