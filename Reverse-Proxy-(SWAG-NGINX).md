@@ -10,5 +10,6 @@ If you're running your Plex server behind a reverse proxy, make sure requests to
         proxy_pass_request_headers off;
     }
 ```
+Note: No proxy.conf is included in this example.
 
 Otherwise you might see issues with external subtitles not being shown.
