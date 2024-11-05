@@ -12,4 +12,5 @@
   * [Userdata folder](https://github.com/pannal/plex-for-kodi/wiki/Advanced-‐-userdata-folder)
   * [AddonSettings](https://github.com/pannal/plex-for-kodi/wiki/Advanced-%E2%80%90-AddonSettings)
   * [Artwork Quality](https://github.com/pannal/plex-for-kodi/wiki/Advanced-%E2%80%90-Artwork-Quality)
+  * [Reverse Proxy (SWAG/NGINX)](https://github.com/pannal/plex-for-kodi/wiki/Reverse-Proxy-(SWAG-NGINX))
   * [advancedsettings.xml](https://github.com/pannal/plex-for-kodi/wiki/advancedsettings.xml)
