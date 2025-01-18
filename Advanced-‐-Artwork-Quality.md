@@ -9,6 +9,7 @@ Kodi uses 1080p as its maximum for artwork, which isn't suitable for 4K displays
 ```
   <fanartres>2160</fanartres>
   <imageres>2160</imageres>
+  <imagequalityjpeg>0</imagequalityjpeg>
 ```
 
 4. [Delete your Kodi thumbnail cache](https://www.smarthomebeginner.com/clear-kodi-thumbnails-cache/)
