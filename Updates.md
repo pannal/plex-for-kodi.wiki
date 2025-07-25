@@ -35,7 +35,7 @@ When you switch update sources, let's say, from Repository to Beta, it will imme
 
 When you switch update sources from beta to stable, it will allow a downgrade/sidegrade and it offers it to you exactly once, immediately after you switch the update source. Afterwards it will only offer real updates compared to your currently installed version.
 
-Attention: If you downgrade below 0.8.0-beta4, you'll lose the update functionality, obviously.
+Attention: If you downgrade below 0.8.0-beta4, you'll lose the update functionality, as the internal updater has only been introduced with 0.8.0-beta4.
 
 ## Non-intrusiveness (kind of)
 Well, it is intrusive, as it prompts you when there's an update available, yes. But other than that, it doesn't affect the UI or playback in any way.
