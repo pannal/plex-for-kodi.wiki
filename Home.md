@@ -6,7 +6,7 @@ I am aware that many of you have various Kodi setups tailored to your use case. 
 
 OK, lets get started. Just for the record: Kodi is designed best for TV Screens, not laptops, PCs, phones, etc. You can still use Kodi on all of these devices but the user experience will be more challenging.
 
-That being said, install Kodi wherever it is supported. Once installed, open it up. You may get a popup message saying Kodi needs to access your filesystem or something to that effect. Follow along with that and enable everything.
+That being said, install Kodi wherever it is supported. Once installed, open it up. You may get a popup message saying Kodi needs to access your filesystem or something to that effect. Follow along with that and enable access to everything it needs access to.
 
 In the upper left corner you will see a cog wheel button (settings). Navigate there and select.
 
